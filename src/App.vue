@@ -1,5 +1,7 @@
 <script setup>
   import { ref } from 'vue';
+import BookList from './BookList.vue';
+import Parent from './Parent.vue';
   const comedyClub = { objProperty: "The Comedy Cellar" }
   const message = ref('Something rather nice to hear!')
   const imgPath = ref('src/screenshot.png')
@@ -12,6 +14,10 @@
 </script>
 
 <template>
+<Parent />
+
+  <BookList />
+
   <h1>You did it!</h1>
   <div v-for="x in 3" :key="'loop-x-' + x">
     <p>{{ x }}</p>
